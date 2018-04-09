@@ -15,6 +15,6 @@ lorem ipsum
 
 Table Of Contents
 =================
-* [Setup](/Setup)
-* Automated Tasks
-* [Storboard](/Storboard)
+* [Setup](../Setup)
+* [Automated Tasks](../Automated-Tasks)
+* [Storyboard](../Storyboard)
