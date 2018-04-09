@@ -1,0 +1,22 @@
+- About
+- Resume
+  - Link To Google Docs Resume
+- Services
+- Portfolio
+  - Portfolio Entries
+  - Live Demo Links
+    - Portfolio Page
+- Blog
+  - Blog Entries
+  - Blog Post
+- Contact
+  - Form To Submit Email
+- Admin*
+  - Portfolio
+    - Create
+    - Update
+    - Delete
+  - Blog
+    - Create
+    - Update
+    - Delete
