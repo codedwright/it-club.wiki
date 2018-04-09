@@ -1,5 +1,3 @@
-# Setup
-
  - [Install VS Code](https://code.visualstudio.com/Download) (Or Preferred Code Editor)
  - [Install NodeJS](https://nodejs.org/en/download/) (v8.11.1)
  - [Install Git](git-scm.com/download/win) (2.16.2.windows.1)
