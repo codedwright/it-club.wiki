@@ -11,7 +11,7 @@ We aim to show that anyone can learn the basics; we engage students and communit
 We explore the internet of things as a system of interrelated computing devices, mechanical and digital machines. Students in our organization also participate in official competitions in various computing and informatics areas.
 
 **Project Goals:**<br>
-lorem ipsum
+Create a collaborative project to practice team development, integrating technologies outside of the curriculum to enhance our understanding of full-stack development and develop a solid understanding of unit and end-to-end tests. The IT Club website will build upon software conventional standards, to learn verbose atomic commits and semantic version control. This project will teach api and dependency integration, as well as task automation and test driven development.
 
 Table Of Contents
 =================
