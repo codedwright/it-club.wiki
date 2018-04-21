@@ -100,7 +100,7 @@
   * Education (Required)
   * Projects (Required)
     * Doesn’t Need To Be Complete
-  * <!-- optional -->
+  * -- optional --
   * Experience*
   * Personal Info*
   * Skills*
