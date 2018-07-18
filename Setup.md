@@ -7,4 +7,4 @@
     * `Git: Clone Repo` 
     * `https://github.com/codedwright/portfolio.git`
  - Install packages `npm install` and make sure packages are updated
-    * `npm install -g npm-check-updates` use `ncu` to check for updates and `ncu -u` and `npm i` to update
+    * `npm install -g npm-check-updates` use `ncu` to check for updates and `ncu -a` and `npm i` to update
