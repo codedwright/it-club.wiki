@@ -16,18 +16,18 @@ Assuming you have some specific update to files.xyz (referenced as "files")
   * Where `-m "Commit message"` (your commit message) will be structured in the ways described below.
 
 # Commit message 
-* Only first line required
+* Only first line required*
 * Presentense verbs only
 * Lowercase only
 
 ## Format
-<type>(<scope>): <subject>
-<BLANK LINE>*
-<body>*
-<BLANK LINE>*
-<footer>*
+type(scope): subject<br>
+_BLANK LINE_* <br>
+body* <br>
+_BLANK LINE_* <br>
+footer* <br>
 
-## type
+## "type"
 This describes the kind of change that this commit is providing.
 * feat (feature)
 * fix (bug fix)
