@@ -13,3 +13,12 @@ When you’re just getting started with automating your JavaScript testing, ther
 It’s a proven fact that people will go to great lengths to avoid negative outcomes. This is why presenting potential dangers in a way that resonates with your target audience can be a powerful attention-grabber to fuel your headlines, clicks, and, ultimately, conversions.
 * [The 7 worst landing pages ever](https://www.justinmind.com/blog/the-7-worst-landing-pages-ever/)<br>
 Landing page design is a key part of the customer experience journey. Landing pages are one of the earliest points of interaction between your users and brand, and are responsible for converting visitors into returning customers. But if visitors don’t engage with your landing page, then your design has failed.
+
+Table Of Contents
+=================
+* [Setup](Setup)
+* [Automated Tasks](Automated-Tasks)
+* [Commit Convention](Commit-Convention)
+* [Storyboard](Storyboard)
+* [Reading Materials](Reading-Materials)
+* [Products](Products)
