@@ -8,3 +8,12 @@
     * `https://github.com/codedwright/portfolio.git`
  - Install packages `npm install` and make sure packages are updated
     * `npm install -g npm-check-updates` use `ncu` to check for updates and `ncu -a` and `npm i` to update
+
+Table Of Contents
+=================
+* [Setup](Setup)
+* [Automated Tasks](Automated-Tasks)
+* [Commit Convention](Commit-Convention)
+* [Storyboard](Storyboard)
+* [Reading Materials](Reading-Materials)
+* [Products](Products)
