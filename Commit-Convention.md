@@ -23,6 +23,7 @@ Assuming you have some specific update to files.xyz (referenced as "files")
 ## Processes
 * `git prune` prunes tracked files / branches that are no longer on the origin.
 * `git fetch remoteName branchName` updates tracked files / branches in your local repo.
+* `git fetch/pull --all`
 * `git reset -- files` unstages files; that is, it copies files from the latest commit to the stage. 
   * Use this command to "undo" a `git add _files_`. You can also git reset to unstage everything.
 * `git checkout -- files` copies files from the stage to the working directory. 
