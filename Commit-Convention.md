@@ -14,6 +14,7 @@ Assuming you have some specific update to files.xyz (referenced as "files")
 * `git add files` copies files (at their current state) to the stage.
 * `git commit -m "Commit message"` saves a snapshot of the stage as a commit.
   * `git commit -a -m "Commit message"` is equivalent to running git add on all filenames that existed in the latest commit, and then running `git commit`.
+  * `git add -A && git commit -m "Commit message"` is equivalent to running git add ALL and then running `git commit`.
   * Where `-m "Commit message"` (your commit message) will be structured in the ways described below.
   * Your changes then go to the HEAD of your local working copy.
 * `git push origin master` sends all committed changes to your remote repository. 
