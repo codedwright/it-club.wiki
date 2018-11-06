@@ -56,21 +56,24 @@ Assuming you have some specific update to files.xyz (referenced as "files")
 * Lowercase only
 
 ## Format
-type(scope): subject<br>
-_BLANK LINE_* <br>
-body* <br>
-_BLANK LINE_* <br>
-footer* <br>
+`<type>(<scope>): <subject>`<br>
+`<body>`<br>
+`<footer>`<br>
 
-## "type"
+## Allowed `<type>` values
 This describes the kind of change that this commit is providing.
-* feat (feature)
-* fix (bug fix)
-* docs (documentation)
-* style (formatting, missing semi colons, …)
-* refactor
-* test (when adding missing tests)
-* chore (maintain)
+* feat (new feature for the user, not a new feature for build script)
+* fix (bug fix for the user, not a fix to a build script)
+* docs (changes to the documentation)
+* style (formatting, missing semi colons, etc; no production code change)
+* refactor (refactoring production code, eg. renaming a variable)
+* test (adding missing tests, refactoring tests; no production code change)
+* chore (updating grunt tasks etc; no production code change)
+
+## `<scope>` values
+One word, general scope of task
+
+[Git Commit Msg](http://karma-runner.github.io/3.0/dev/git-commit-msg.html)
 
 Table Of Contents
 =================
